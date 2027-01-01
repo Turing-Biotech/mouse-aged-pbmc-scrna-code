@@ -1,5 +1,7 @@
 # mouse-aged-pbmc-scrna-code
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25864382.svg)](https://doi.org/10.5281/zenodo.25864382)
+
 Metabolomics figure code from a mouse immune-aging study. From LC-MS metabolomics (Ctrl vs PLC, three biological replicates per group) it produces a `pheatmap` heatmap of a curated compound panel and of the full compound table, a volcano plot of differentially expressed metabolites, and a nested donut chart of HMDB class counts.
 
 ## Pipeline layout
@@ -27,6 +29,14 @@ Figures from LC-MS metabolomics (Ctrl vs PLC, three replicates per group):
 ## A note on paths
 
 The script still carries absolute paths from the original working environment (data and output dirs). Edit the `setwd()` and `read.xlsx()` paths to match your data layout before running anything.
+
+## Citation
+
+This code is archived on Zenodo. To cite it:
+
+> Liu, Hailiang & Wu, Ming (2027). Metabolomics figure code for a mouse immune-aging study (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25864382
+
+A machine-readable form is available in [CITATION.cff](CITATION.cff).
 
 ## License
 
@@ -65,6 +75,14 @@ MIT License. See [LICENSE](LICENSE).
 ## 关于路径的说明
 
 脚本里仍保留原始工作环境的绝对路径（数据目录、输出目录）。运行前请先把 `setwd()` 和 `read.xlsx()` 路径改成你自己的数据布局。
+
+## 引用
+
+本代码已存档于 Zenodo，引用方式：
+
+> Liu, Hailiang & Wu, Ming (2027). Metabolomics figure code for a mouse immune-aging study (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25864382
+
+机器可读格式见 [CITATION.cff](CITATION.cff)。
 
 ## 许可证
 

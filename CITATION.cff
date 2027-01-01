@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Metabolomics figure code for a mouse immune-aging study (v1.0.0)"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Hailiang
+    affiliation: Tongji University
+    email: hailiang_1111@tongji.edu.cn
+contributors:
+  - family-names: Wu
+    given-names: Ming
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25864382
+keywords:
+  - metabolomics
+  - mass spectrometry
+  - immune aging
+  - mouse
+  - R
+license: MIT
+version: v1.0.0
+date-released: 2027-01-01
+url: "https://github.com/Turing-Biotech/mouse-aged-pbmc-scrna-code"
+repository-code: "https://github.com/Turing-Biotech/mouse-aged-pbmc-scrna-code"
