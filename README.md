@@ -28,6 +28,10 @@ Figures from LC-MS metabolomics (Ctrl vs PLC, three replicates per group):
 
 The script still carries absolute paths from the original working environment (data and output dirs). Edit the `setwd()` and `read.xlsx()` paths to match your data layout before running anything.
 
+## License
+
+MIT License. See [LICENSE](LICENSE).
+
 ---
 
 # 中文说明
@@ -61,3 +65,7 @@ The script still carries absolute paths from the original working environment (d
 ## 关于路径的说明
 
 脚本里仍保留原始工作环境的绝对路径（数据目录、输出目录）。运行前请先把 `setwd()` 和 `read.xlsx()` 路径改成你自己的数据布局。
+
+## 许可证
+
+MIT 许可证，见 [LICENSE](LICENSE)。
