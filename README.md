@@ -34,7 +34,7 @@ The script still carries absolute paths from the original working environment (d
 
 This code is archived on Zenodo. To cite it:
 
-> Liu, Hailiang & Wu, Ming (2027). Metabolomics figure code for a mouse immune-aging study (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25864382
+> Liu, Hailiang (2027). Metabolomics figure code for a mouse immune-aging study (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25864382
 
 A machine-readable form is available in [CITATION.cff](CITATION.cff).
 
@@ -80,7 +80,7 @@ MIT License. See [LICENSE](LICENSE).
 
 本代码已存档于 Zenodo，引用方式：
 
-> Liu, Hailiang & Wu, Ming (2027). Metabolomics figure code for a mouse immune-aging study (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25864382
+> Liu, Hailiang (2027). Metabolomics figure code for a mouse immune-aging study (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25864382
 
 机器可读格式见 [CITATION.cff](CITATION.cff)。
 

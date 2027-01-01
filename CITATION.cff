@@ -7,9 +7,6 @@ authors:
     given-names: Hailiang
     affiliation: Tongji University
     email: hailiang_1111@tongji.edu.cn
-contributors:
-  - family-names: Wu
-    given-names: Ming
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25864382
