@@ -1,4 +1,4 @@
-# mouse-aged-pbmc-scrna-code
+# BAT-PLC-code
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25864382.svg)](https://doi.org/10.5281/zenodo.25864382)
 
