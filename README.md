@@ -1,6 +1,6 @@
 # BAT-PLC-code
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25864382.svg)](https://doi.org/10.5281/zenodo.25864382)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25869114.svg)](https://doi.org/10.5281/zenodo.25869114)
 
 Metabolomics figure code from a mouse immune-aging study. From LC-MS metabolomics (Ctrl vs PLC, three biological replicates per group) it produces a `pheatmap` heatmap of a curated compound panel and of the full compound table, a volcano plot of differentially expressed metabolites, and a nested donut chart of HMDB class counts.
 
@@ -34,7 +34,7 @@ The script still carries absolute paths from the original working environment (d
 
 This code is archived on Zenodo. To cite it:
 
-> Liu, Hailiang (2027). Metabolomics figure code for a mouse immune-aging study (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25864382
+> Liu, Hailiang (2027). Propionylcarnitine promotes hippocampal metabolic support and cognitive function through astrocytic PHGDH and PKM2 (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25869114
 
 A machine-readable form is available in [CITATION.cff](CITATION.cff).
 
@@ -80,7 +80,7 @@ MIT License. See [LICENSE](LICENSE).
 
 本代码已存档于 Zenodo，引用方式：
 
-> Liu, Hailiang (2027). Metabolomics figure code for a mouse immune-aging study (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25864382
+> Liu, Hailiang (2027). Propionylcarnitine promotes hippocampal metabolic support and cognitive function through astrocytic PHGDH and PKM2 (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25869114
 
 机器可读格式见 [CITATION.cff](CITATION.cff)。
 

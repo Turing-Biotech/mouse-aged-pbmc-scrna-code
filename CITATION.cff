@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "Metabolomics figure code for a mouse immune-aging study (v1.0.0)"
+title: "Propionylcarnitine promotes hippocampal metabolic support and cognitive function through astrocytic PHGDH and PKM2 (v1.0.0)"
 type: software
 authors:
   - family-names: Liu
@@ -9,7 +9,7 @@ authors:
     email: hailiang_1111@tongji.edu.cn
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.25864382
+    value: 10.5281/zenodo.25869114
 keywords:
   - metabolomics
   - mass spectrometry
